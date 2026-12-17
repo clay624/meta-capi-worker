@@ -1,0 +1,7 @@
+{
+  "name": "meta-capi-worker",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test", "deploy": "wrangler deploy" }
+}

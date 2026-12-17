@@ -1,0 +1,9 @@
+name = "meta-capi-worker"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+API_VERSION = "v21.0"
+# PIXEL_ID can live here; CAPI_TOKEN and SHARED_SECRET go in secrets:
+#   npx wrangler secret put CAPI_TOKEN
+#   npx wrangler secret put SHARED_SECRET
